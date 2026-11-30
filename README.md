@@ -20,22 +20,9 @@ Open an [issue](../../issues/new/choose) and include:
 
 Known issues and fixes are tracked as issues with the `known issue` label.
 
-## Paid add-ons (Superhive)
+## Paid add-ons
 
-More 3D-print tools for Blender from the same maker are in our store: **[superhivemarket.com/creators/sonneblomdigitaal](https://superhivemarket.com/creators/sonneblomdigitaal)**
-
-Examples (prices in USD as listed on 30 Nov 2026; the store shows the current price):
-
-| Add-on | Price |
-|---|---|
-| [Print Fix - Mesh Repair for 3D Printing](https://superhivemarket.com/products/print-fix) | $15 |
-| [Wall Thickness Checker for 3D Printing](https://superhivemarket.com/products/wall-thickness-checker) | $12 |
-| [Precision Holes & Inserts](https://superhivemarket.com/products/precision-holes) | $14 |
-| [Bed Fit Splitter](https://superhivemarket.com/products/bed-fit-splitter) | $19 |
-| [Print Pack Batch - STL & 3MF Folder Check, Fix and Export](https://superhivemarket.com/products/print-pack-batch) | $29 |
-| [Print Repair Kit (6 add-ons)](https://superhivemarket.com/products/print-repair-kit) | $32 |
-| [Bed Prep & Export Kit (5 add-ons)](https://superhivemarket.com/products/bed-prep-export-kit) | $31 |
-| [3D Print Suite for Blender - Print-Prep Bundle](https://superhivemarket.com/products/3d-print-suite-bundle) | $139 |
+More 3D-print tools for Blender (mesh repair, wall thickness, bed splitting, bundles): **[Blender add-ons on Superhive](https://superhivemarket.com/creators/sonneblomdigitaal)**. Community: [Discord](https://discord.gg/ZsmpyMDUqN).
 
 ## License
 GPL-3.0-or-later for the free extensions.
